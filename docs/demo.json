@@ -1,0 +1,25 @@
+{
+  "files_inventoried": 6,
+  "logical_bytes_inventoried": 95,
+  "files_hashed": 5,
+  "duplicate_groups": [
+    {
+      "bytes_per_file": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "paths": [
+        "backup/empty-copy.bin",
+        "exports/empty.bin"
+      ]
+    },
+    {
+      "bytes_per_file": 26,
+      "sha256": "df59e6b5fc1ea01736cf6e41b649b386679775ca8cfb02927e18ac373aac52b5",
+      "paths": [
+        "backup/board-copy.txt",
+        "design/board.txt"
+      ]
+    }
+  ],
+  "skipped": [],
+  "errors": []
+}
