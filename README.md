@@ -4,6 +4,8 @@
 
 ![Ariadne synthetic audit: six files, five hashed, two matching-content groups, no source changes](docs/preview.svg)
 
+*Illustrative preview of the fictional fixture, not a live screen capture. See the generated [HTML report](docs/demo.html) for the actual output.*
+
 ## Project overview
 
 The private Ariadne project evolved through multiple versions of an archive inventory and duplicate-analysis workflow. It used a persistent catalog, SHA-256 hashing, folder-comparison and review-before-action reporting. The engineering tradeoff is reducing repeated file reads while retaining enough evidence to distinguish identical content from similarly named or sized files.
@@ -84,3 +86,7 @@ There is deliberately no automatic deletion, move, deduplication or archive-rest
 Grant Flores-DeWilde · engineering software portfolio. [Engineering portfolio](https://grantfloresdewilde.github.io/)
 
 This public demonstration provides a runnable way to evaluate the project's approach without exposing operational data or the private development repository.
+
+The next visual validation step is to regenerate the fictional fixture report, open it in a browser and capture the rendered duplicate groups and coverage summary.
+
+No open-source license has been selected for this portfolio edition.
